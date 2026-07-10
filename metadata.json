@@ -1,0 +1,6 @@
+{
+  "name": "Ujungbatu Market",
+  "description": "A modern, multi-merchant online minimarket app for Ujungbatu featuring Customer, Merchant, Admin, and Courier modules with automatic commission routing and smart delivery fees.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
